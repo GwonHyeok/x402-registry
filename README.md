@@ -4,17 +4,17 @@
 
 Bring your AI agent, app, API or payment facilitator to [X402blockchains](https://x402blockchains.com). Projects on Base, Solana, BNB Chain and other networks can apply.
 
-**[Submit your project →](https://github.com/X402blockchains/x402-registry/new/main?filename=proposals/YOUR-PROJECT.md&value=%23%20Project%20name%0A%0A%23%23%20Basic%20details%0A-%20Project%20name%3A%0A-%20What%20does%20it%20do%3F%20%282%E2%80%933%20sentences%29%3A%0A-%20Type%3A%20AI%20agent%20%2F%20app%20%2F%20API%20%2F%20facilitator%0A-%20Official%20website%3A%0A-%20Logo%20URL%3A%0A-%20Documentation%20or%20getting-started%20link%3A%0A-%20Public%20support%20channel%3A%0A%0A%23%23%20Networks%20and%20activity%0A-%20Networks%3A%20Base%20%2F%20Solana%20%2F%20BNB%20Chain%20%2F%20other%20%28name%20it%29%0A-%20Public%20explorer%20or%20analytics%20link%2C%20if%20available%3A%0A-%20App%20contract%2Fprogram%20or%20receiving%20addresses%2C%20with%20their%20networks%2C%20if%20available%3A%0A-%20Proof%20that%20you%20represent%20the%20project%20%28official%20website%2C%20repository%20or%20public%20announcement%29%3A%0A%0A%23%23%20Payments%20%E2%80%94%20only%20if%20your%20product%20accepts%20payments%0AWrite%20%E2%80%9CNot%20applicable%E2%80%9D%20if%20it%20does%20not.%0A-%20Paid%20endpoint%20and%20HTTP%20method%3A%0A-%20Facilitator%20used%3A%0A-%20Payment%20scheme%2Fversion%3A%0A-%20Token%20contract%2Fmint%20and%20decimals%3A%0A-%20Successful%20payment%20transaction%20link%20for%20each%20supported%20network%3A%0A-%20Facilitator%20applicants%3A%20public%20supported%2Fverify%2Fsettle%20URLs%20and%20signer%2Frelayer%20addresses%3A%0A%0A%23%23%20Website%20application%0A-%20Website%20application%20reference%2C%20if%20you%20have%20one%3A%0A-%20Related%20issue%20or%20previous%20pull%20request%2C%20if%20any%3A%0A%0ADo%20not%20include%20private%20contact%20details%2C%20passwords%2C%20API%20keys%2C%20private%20keys%20or%20signed%20payment%20authorizations.%0A)**
+[Submit your project →](https://github.com/X402blockchains/x402-registry/new/main?filename=proposals/YOUR-PROJECT.md&value=%23%20Project%20name%0A%0A%23%23%20Basic%20details%0A-%20Project%20name%3A%0A-%20What%20does%20it%20do%3F%20%282%E2%80%933%20sentences%29%3A%0A-%20Type%3A%20AI%20agent%20%2F%20app%20%2F%20API%20%2F%20facilitator%0A-%20Official%20website%3A%0A-%20Logo%20URL%3A%0A-%20Documentation%20or%20getting-started%20link%3A%0A-%20Public%20support%20channel%3A%0A%0A%23%23%20Networks%20and%20activity%0A-%20Networks%3A%20Base%20%2F%20Solana%20%2F%20BNB%20Chain%20%2F%20other%20%28name%20it%29%0A-%20Public%20explorer%20or%20analytics%20link%2C%20if%20available%3A%0A-%20App%20contract%2Fprogram%20or%20receiving%20addresses%2C%20with%20their%20networks%2C%20if%20available%3A%0A-%20Proof%20that%20you%20represent%20the%20project%20%28official%20website%2C%20repository%20or%20public%20announcement%29%3A%0A%0A%23%23%20Payments%20%E2%80%94%20only%20if%20your%20product%20accepts%20payments%0AWrite%20%E2%80%9CNot%20applicable%E2%80%9D%20if%20it%20does%20not.%0A-%20Paid%20endpoint%20and%20HTTP%20method%3A%0A-%20Facilitator%20used%3A%0A-%20Payment%20scheme%2Fversion%3A%0A-%20Token%20contract%2Fmint%20and%20decimals%3A%0A-%20Successful%20payment%20transaction%20link%20for%20each%20supported%20network%3A%0A-%20Facilitator%20applicants%3A%20public%20supported%2Fverify%2Fsettle%20URLs%20and%20signer%2Frelayer%20addresses%3A%0A%0A%23%23%20Website%20application%0A-%20Website%20application%20reference%2C%20if%20you%20have%20one%3A%0A-%20Related%20issue%20or%20previous%20pull%20request%2C%20if%20any%3A%0A%0ADo%20not%20include%20private%20contact%20details%2C%20passwords%2C%20API%20keys%2C%20private%20keys%20or%20signed%20payment%20authorizations.%0A)
 
 No command line is needed. You can prepare your proposal in your browser.
 
 ## Three easy steps
 
-1. **Fill in your details.** Click “Submit your project”. Change `YOUR-PROJECT.md` to your project name, for example `my-agent.md`, and complete the short template.
-2. **Send a pull request.** Click GitHub’s green button to save your proposal. If GitHub offers to fork the repository, continue with that option. Then click **Create pull request**. Give it a title such as `List My Agent`.
-3. **Wait for review.** We check the project and reply on your pull request if anything is missing. You can edit the same proposal to provide updates.
+1. Fill in your details. Click “Submit your project”. Change `YOUR-PROJECT.md` to your project name, for example `my-agent.md`, and complete the short template.
+2. Send a pull request. Click GitHub’s green button to save your proposal. If GitHub offers to fork the repository, continue with that option. Then click Create pull request. Give it a title such as `List My Agent`.
+3. Wait for review. We check the project and reply on your pull request if anything is missing. You can edit the same proposal to provide updates.
 
-**Using the website application too?** Copy your pull-request link and paste it into your website application. Both should describe the same project. A submitted form or pull request does not automatically publish a listing.
+Using the website application too? Copy your pull-request link and paste it into your website application. Both should describe the same project. A submitted form or pull request does not automatically publish a listing.
 
 ## What should I provide?
 
@@ -26,7 +26,7 @@ No command line is needed. You can prepare your proposal in your browser.
 | Supported networks and a public support channel | Facilitator details for products that use x402 payments |
 | A public link showing you represent the project | A website application reference or related issue |
 
-An agent does **not** need to accept payments to apply. Write **Not applicable** in the payment section if it does not. Missing activity data is not zero usage: transaction and wallet figures appear only after a reliable feed is connected.
+An agent does not need to accept payments to apply. Write Not applicable in the payment section if it does not. Missing activity data is not zero usage: transaction and wallet figures appear only after a reliable feed is connected.
 
 ## Payment facilitator applications
 
@@ -40,7 +40,7 @@ See the [dated listing review queue](REVIEW_QUEUE.md) for open registry proposal
 
 ## What happens after review?
 
-**Proposal → checks and any corrections → approval → integration and publication.**
+Proposal → checks and any corrections → approval → integration and publication.
 
 These are manual steps. Merging a proposal does not automatically deploy the website, start an indexer or verify every historical transaction. Approval is not a security audit, endorsement or a guarantee of listing or review time. Paid promotion does not replace listing review.
 
@@ -48,6 +48,23 @@ These are manual steps. Merging a proposal does not automatically deploy the web
 
 For corrections, update your open proposal or submit a new PR referencing the existing listing. Keep public facts and source links current. Never invent transaction counts or user numbers.
 
-**Keep credentials and private details out of GitHub.** Do not publish passwords, API keys, private keys, signed payment authorizations or private contact details. The website’s private contact email and submission access key do not belong in a proposal.
+Keep credentials and private details out of GitHub. Do not publish passwords, API keys, private keys, signed payment authorizations or private contact details. The website’s private contact email and submission access key do not belong in a proposal.
 
 [Browse proposals](https://github.com/X402blockchains/x402-registry/pulls) · [Ask a question](https://github.com/X402blockchains/x402-registry/issues) · [Explorer source](https://github.com/X402blockchains/x402blockchain)
+
+
+## Confirming publication and activity
+
+After approval, keep three separate checks in the listing record:
+
+| Check | Evidence to record |
+|---|---|
+| Review complete | Approval comment or merged proposal, approved scope and review date |
+| Website published | Exact public profile URL, working logo, correct official links and publication check date |
+| Activity connected | Data source, network, tracked addresses, measurement window and last successful refresh |
+
+A merged proposal may still be awaiting website publication. If your approved project is missing, reply on the original proposal with the expected project name, approval link and website page checked. Do not open duplicate applications.
+
+For activity corrections, include the affected profile URL, exact UTC period, chain and sampled transaction hashes. Distinguish facilitator settlement transactions from merchant receipts and general wallet transfers. State whether volume covers USDC only or other assets, and separate incoming payments from outgoing transfers. Different measurement scopes must not be combined without explanation.
+
+When a feed is unavailable or stale, preserve its last successful refresh time and describe the limitation. Missing data is not evidence of zero activity.
