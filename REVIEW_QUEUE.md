@@ -1,5 +1,38 @@
 # Listing review queue
 
+## Current queue snapshot — 29 November 2026
+
+Checked in Asia/Kuala_Lumpur. This is a count of open GitHub conversations, not an approval count or a list of distinct projects. Website-only applications are excluded.
+
+| Repository | Open pull requests | Open issues |
+| --- | ---: | ---: |
+| [x402-registry](https://github.com/X402blockchains/x402-registry/pulls) | 30 | 5 |
+| [awesome-x402](https://github.com/X402blockchains/awesome-x402/pulls) | 16 | 3 |
+| [x402blockchain](https://github.com/X402blockchains/x402blockchain/pulls) | 0 | 2 |
+| [x402-solana-registry](https://github.com/X402blockchains/x402-solana-registry/pulls) | 0 | 0 |
+| Total | 46 | 10 |
+
+There are 56 open conversations. GitHub's issues API includes pull requests, which were separated before counting. Open proposals can already hold a scoped approval or request corrections; do not interpret all 46 open PRs as unapproved projects.
+
+### New conversations created 27–29 November (Malaysia time)
+
+These six PRs describe five project names; TaxRail applied to two repositories. The dates below are creation dates, not later edits.
+
+| Created (Malaysia) | Application |
+| --- | --- |
+| 2026-11-29 | [awesome-x402#28: Add a paid-services section (johnny5 x402, disclosed)](https://github.com/X402blockchains/awesome-x402/pull/28) |
+| 2026-11-28 | [x402-registry#56: Add x402-Services — Skill Safety Inspector + Steem-Hive Market Desk (live 402-verified Solana USDC APIs)](https://github.com/X402blockchains/x402-registry/pull/56) |
+| 2026-11-27 | [awesome-x402#27: Add NovaCraft x402 API (Base USDC REST + Streamable HTTP MCP)](https://github.com/X402blockchains/awesome-x402/pull/27) |
+| 2026-11-27 | [awesome-x402#26: Add TaxRail to Developer tools](https://github.com/X402blockchains/awesome-x402/pull/26) |
+| 2026-11-27 | [x402-registry#55: List TaxRail (proposals/taxrail.md)](https://github.com/X402blockchains/x402-registry/pull/55) |
+| 2026-11-27 | [awesome-x402#25: Add FMF Tools to the ecosystem list](https://github.com/X402blockchains/awesome-x402/pull/25) |
+
+Review the actual proposal and subsequent replies before deciding readiness. This snapshot does not approve, merge or publish any project. Memory01 now has a newer [proposal #54](https://github.com/X402blockchains/x402-registry/pull/54); review its relationship to the older #38 before counting it separately. Horizon Pulse's current [#37](https://github.com/X402blockchains/x402-registry/pull/37) title reports 88 paid HTTP resources; the historical 84-resource wording below is retained as a dated record, not a current verified count.
+
+## Historical snapshot — 26 November 2026
+
+The following records preserve the earlier queue, decisions and follow-ups. Their counts describe that date only. Use the current snapshot above for open-conversation totals.
+
 Snapshot: 26 November 2026 (Asia/Kuala_Lumpur), after the merges and applicant follow-ups below. This is a dated index of public GitHub submissions, not a live dashboard or a website-publication list. Use each linked conversation for current evidence, requested changes and decisions. Website-only applications are outside this count.
 
 ## Open submissions
@@ -10,9 +43,9 @@ Snapshot: 26 November 2026 (Asia/Kuala_Lumpur), after the merges and applicant f
 | [awesome-x402](https://github.com/X402blockchains/awesome-x402) | 12 | 3 |
 | [x402blockchain](https://github.com/X402blockchains/x402blockchain) | 0 | 2 |
 
-The **48 open conversations** comprise **38 pull requests and 10 issues**. These are not 48 distinct new applicants: some are duplicates, updates to approved projects, data corrections or policy discussions. The previous 25 November snapshot recorded 47 conversations; new submissions and subsequent merges changed the queue.
+The 48 open conversations comprise 38 pull requests and 10 issues. These are not 48 distinct new applicants: some are duplicates, updates to approved projects, data corrections or policy discussions. The previous 25 November snapshot recorded 47 conversations; new submissions and subsequent merges changed the queue.
 
-There are **37 canonical pending-project applications** in the follow-up table below. Nettrux's existing general-directory approval, Horizon Pulse's metadata update and Vextorium's separate website request must not be counted as new unapproved projects. Manteclaw's Base and Solana proposals are treated as one project with separate network scopes.
+There are 37 canonical pending-project applications in the follow-up table below. Nettrux's existing general-directory approval, Horizon Pulse's metadata update and Vextorium's separate website request must not be counted as new unapproved projects. Manteclaw's Base and Solana proposals are treated as one project with separate network scopes.
 
 ## Completed merges, 26 November 2026
 
@@ -27,10 +60,10 @@ A merged proposal does not automatically deploy the website, activate indexing, 
 
 ## Approved entries and updates awaiting correction
 
-- **Nettrux:** [registry#35](https://github.com/X402blockchains/x402-registry/pull/35) and [awesome#16](https://github.com/X402blockchains/awesome-x402/pull/16) retain general project/reference approval. Both remain unmerged while the applicant replaces the unverified “first 3PL” claim with the approved factual freight-logistics description and preserves the statement that public x402 pay-and-book is not enabled. The applicant was asked to make the edits; contributor branches were not changed.
-- **Horizon Pulse:** [registry#37](https://github.com/X402blockchains/x402-registry/pull/37) is a catalogue/count/contact update to an existing approval. The applicant's latest 84-paid-resource/75-MCP-tool report needs dated catalogue links and explicit count definitions. Preserve existing Base/Solana HTTP and Base-only MCP scope.
-- **Vextorium:** [website issue#7](https://github.com/X402blockchains/x402blockchain/issues/7) is separate from its existing registry approval. Confirm website publication separately.
-- **Quantum Shield paid integration:** [follow-up on merged #34](https://github.com/X402blockchains/x402-registry/pull/34#issuecomment-7184866062) requests a retained challenge, payment-to-delivered-report correlation, consistent facilitator identification and buyer recovery details. General directory inclusion must not be presented as paid-integration verification.
+- Nettrux: [registry#35](https://github.com/X402blockchains/x402-registry/pull/35) and [awesome#16](https://github.com/X402blockchains/awesome-x402/pull/16) retain general project/reference approval. Both remain unmerged while the applicant replaces the unverified “first 3PL” claim with the approved factual freight-logistics description and preserves the statement that public x402 pay-and-book is not enabled. The applicant was asked to make the edits; contributor branches were not changed.
+- Horizon Pulse: [registry#37](https://github.com/X402blockchains/x402-registry/pull/37) is a catalogue/count/contact update to an existing approval. The applicant's latest 84-paid-resource/75-MCP-tool report needs dated catalogue links and explicit count definitions. Preserve existing Base/Solana HTTP and Base-only MCP scope.
+- Vextorium: [website issue#7](https://github.com/X402blockchains/x402blockchain/issues/7) is separate from its existing registry approval. Confirm website publication separately.
+- Quantum Shield paid integration: [follow-up on merged #34](https://github.com/X402blockchains/x402-registry/pull/34#issuecomment-7184866062) requests a retained challenge, payment-to-delivered-report correlation, consistent facilitator identification and buyer recovery details. General directory inclusion must not be presented as paid-integration verification.
 
 ## Applicant follow-ups, 26 November 2026
 
@@ -76,7 +109,7 @@ Each of the following 37 canonical applications received a project-specific comm
 | FractalAI PQC Receipts | [awesome-x402#3](https://github.com/X402blockchains/awesome-x402/pull/3#issuecomment-7184941658) |
 | Clarity | [awesome-x402#1](https://github.com/X402blockchains/awesome-x402/pull/1#issuecomment-7184943282) |
 
-Additional correction/follow-up comments were posted for [Nettrux registry#35](https://github.com/X402blockchains/x402-registry/pull/35#issuecomment-7184863433), [Nettrux awesome#16](https://github.com/X402blockchains/awesome-x402/pull/16#issuecomment-7184864847), [Quantum Shield #34](https://github.com/X402blockchains/x402-registry/pull/34#issuecomment-7184866062) and [Horizon Pulse #37](https://github.com/X402blockchains/x402-registry/pull/37#issuecomment-7184867243): **41 posted follow-up comments in total**. All comments were read back under X402blockchains after posting.
+Additional correction/follow-up comments were posted for [Nettrux registry#35](https://github.com/X402blockchains/x402-registry/pull/35#issuecomment-7184863433), [Nettrux awesome#16](https://github.com/X402blockchains/awesome-x402/pull/16#issuecomment-7184864847), [Quantum Shield #34](https://github.com/X402blockchains/x402-registry/pull/34#issuecomment-7184866062) and [Horizon Pulse #37](https://github.com/X402blockchains/x402-registry/pull/37#issuecomment-7184867243): 41 posted follow-up comments in total. All comments were read back under X402blockchains after posting.
 
 ## Recent submissions, 25–26 November 2026
 
